@@ -2,6 +2,10 @@
 
 A modern digital magazine website inspired by contemporary fashion, music, and culture publications. This project features an editorial-style layout with a visually engaging homepage, featured articles, news gallery, and magazine showcase.
 
+## 📸 Preview
+
+![Entomora Landing Page Preview](Entomora_Landing_Page.png)
+
 ## 🌐 Project Overview
 
 The Editorial is a frontend website designed to represent a modern online magazine. It focuses on clean layouts, bold typography, structured content sections, and image-based visual storytelling.
