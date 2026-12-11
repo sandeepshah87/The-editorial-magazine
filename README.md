@@ -4,7 +4,7 @@ A modern digital magazine website inspired by contemporary fashion, music, and c
 
 ## 📸 Preview
 
-![Entomora Landing Page Preview](Entomora_Landing_Page.png)
+![Entomora Landing Page Preview](The-editorial-magazine.png)
 
 ## 🌐 Project Overview
 
