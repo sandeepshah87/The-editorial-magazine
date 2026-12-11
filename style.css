@@ -1,0 +1,457 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #b00803;
+}
+
+.section-1{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 10% 90%;
+    grid-template-areas: 
+    "top top"
+    "left right";
+    border: 5px solid #621910;
+}
+
+.top{
+    background-color: rgb(252, 226, 197);
+    padding: 20px 20px 20px 30px;
+    grid-area: top;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid #621910;
+}
+
+.top h1{
+    font-weight: 600;
+    font-size: 25px;
+}
+
+.top .links{
+    display: flex;
+    gap: 18px;
+}
+
+.links a{
+    text-decoration: none;
+    color: #B80906;
+    font-size: 15px;
+    font-weight: 600;
+    
+}
+
+.top .search{
+    font-size: 13px;
+}
+
+.left{
+    background-color:rgb(252, 226, 197);
+    grid-area: left;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.body-top{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.btton button{
+    border-radius: 10px;
+    background-color: transparent;
+    width: 90px;
+    height: 25px;
+    color:#B80906;
+    border: 2px solid #B80906;
+}
+
+.body-top h1{
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.body-top h3{
+    width: 60%;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.body-top .but-on{
+    background-color: #B80906;
+    font-weight: 900;
+    color: white;
+    height: 40px;
+    width: 200px;
+    border-radius: 50px;
+}
+
+
+.body-bottom{
+    display: flex;
+    gap: 8px;
+    font-size: 45px;
+}
+
+.body-bottom #left-arrow{
+    opacity: 25%;
+}
+
+.right{
+    background-color:rgb(252, 226, 197);
+    grid-area: right;
+    padding: 30px;
+}
+
+.right .img{
+    height: 100%;
+    width: 100%;
+    background-color: #621910;
+    border-radius: 20px;
+    background-image: url(./image.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.section-2{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(252, 226, 197);;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 10% 40% 40% 10%;
+    grid-template-areas: 
+    "sec-top sec-top sec-top sec-top"
+    "sec-b1 sec-b1 sec-b2 sec-b3"
+    "sec-bb1 sec-bb2 sec-bb2 sec-bb3"
+    "sec-bottom sec-bottom sec-bottom sec-bottom";
+    border: 5px solid #621910;
+}
+
+.sec-top{
+    background-color: transparent;
+    grid-area: sec-top;
+    padding: 20px 20px 20px 30px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.sec-top h1{
+    font-weight: 900;
+    font-size: 33px;
+}
+
+.sec-b1 {
+    grid-area: sec-b1;
+    padding: 5px 5px 10px 30px;
+}
+
+.sec-b1 .img-1 {
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./img-11.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sec-b2{
+    grid-area: sec-b2;
+    padding: 10px;
+}
+
+.sec-b2 .img-2{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./img-2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sec-b3{
+    grid-area: sec-b3;
+    padding: 5px 30px 10px 10px;
+}
+
+.sec-b3 .img-3{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./img-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sec-bb1{
+    grid-area: sec-bb1;
+    padding: 5px 5px 10px 30px;
+}
+
+.sec-bb1 .img-4{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./img-4.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.sec-bb2{
+    grid-area: sec-bb2;
+    padding: 10px;
+}
+
+.sec-bb2 .img-5{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./img-5.avif");
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.sec-bb3{
+    grid-area: sec-bb3;
+    padding: 5px 30px 10px 10px;
+}
+
+.sec-bb3 .img-6{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./img-6.jpg");
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+
+.sec-bottom{
+    grid-area: sec-bottom;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sec-bottom button{
+    background-color: transparent;
+    font-weight: 800;
+    font-size: 14px;
+    width: 95%;
+    height: 95%;
+    background-color:#B80906 ;
+    color:white;
+    border: 2px solid #B80906;
+    border-radius: 50px;
+}
+
+.section-3{
+    height: 100%;
+    width: 100%;
+    background-color:rgb(252, 226, 197);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 12% 40% 14% 24% 10%;
+    grid-template-areas: 
+    "sec3-top sec3-top sec3-top sec3-top"
+    "sec3-b1 sec3-b2 sec3-b3 sec3-b4"
+    "sec3-center sec3-center sec3-center sec3-center"
+    "sec3-center2 sec3-center2 sec3-center2 sec3-center2"
+    "sec3-bottom sec3-bottom sec3-bottom sec3-bottom";
+    border: 5px solid #621910;
+}
+
+.sec3-top{
+    grid-area: sec3-top;
+    padding: 0px 40px 0px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sec3-top h1{
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.sec3-top h3{
+    text-decoration: underline;
+}
+
+
+.sec3-b1{
+    grid-area: sec3-b1;
+    padding: 10px 10px 10px 30px;
+}
+
+.sec3-b1 .img3-1{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./3img-1.jxl ");
+    background-size:contain;
+    background-position: top;    
+}
+
+.sec3-b2{
+    grid-area: sec3-b2;
+    padding: 10px;
+}
+
+.sec3-b2 .img3-2{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./3img-2.jpg ");
+    background-size: contain;
+    background-position: top;
+}
+
+.sec3-b3{
+    grid-area: sec3-b3;
+    padding: 10px;
+}
+
+.sec3-b3 .img3-3{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./3img-3\'.jpeg ");
+    background-size: contain;
+    background-position: top;
+}
+
+.sec3-b4{
+    grid-area: sec3-b4;
+    padding: 10px 30px 10px 10px;
+}
+
+.sec3-b4 .img3-4{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-image: url("./3img-4.jpeg ");
+    background-size: contain;
+    background-position: top;
+}
+
+.sec3-center{
+    grid-area: sec3-center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 5px solid #621910;
+    border-bottom: 5px solid #621910;
+}
+
+.sec3-center h1{
+    font-size: 45px;
+    font-weight: 900;
+}
+
+.sec3-center2{
+    grid-area: sec3-center2;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px 30px 30px 80px;
+}
+
+.cnt-left{
+    height: 120px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+}
+
+.cnt-left h1{
+    justify-content: space-between;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.sub1 h3{
+    font-size: 15px;
+}
+
+.cnt-center{
+    height: 120px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+}
+
+.cnt-center h1{
+    justify-content: space-between;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.sub2 h3{
+    font-size: 15px;
+}
+
+.cnt-right{
+    height: 120px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+}
+
+.cnt-right h1{
+    justify-content: space-between;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.sub3 h3{
+    font-size: 15px;
+}
+
+.sec3-bottom{
+    grid-area: sec3-bottom;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 5px solid #621910;
+    border-bottom: 5px solid #621910;
+}
+
+.sec3-bottom h3{
+    font-size: 12px;
+    font-weight: 500;
+}
